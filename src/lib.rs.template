@@ -1,6 +1,6 @@
 //! {{project-name}}: a statically-linked jackdaw extension.
 //!
-//! Shaped for the static-embed pattern — this crate builds as a
+//! Shaped for the static-embed pattern: this crate builds as a
 //! regular rlib on every platform (no `crate-type = ["cdylib"]`,
 //! no dylib machinery, no Windows linker cap to worry about).
 //! Consumers register the extension by depending on this crate
@@ -22,7 +22,7 @@
 //! ```
 //!
 //! A `src/main.rs` launcher that does exactly this is bundled
-//! alongside — see it for a working starting point.
+//! alongside; see it for a working starting point.
 
 use std::sync::Arc;
 

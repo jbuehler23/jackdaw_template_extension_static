@@ -55,7 +55,7 @@ App::new()
 The older cdylib-based
 [`jackdaw_template_extension`](https://github.com/jbuehler23/jackdaw_template_extension)
 produces a drop-in `.so` / `.dylib` / `.dll` that the editor
-dlopens at runtime — great for distributing extensions to other
+dlopens at runtime. Great for distributing extensions to other
 jackdaw users without recompiling the editor. But the cdylib/FFI
 path is **currently unstable on Windows**: the editor's SDK proxy
 dylib hits MSVC's 65,535 export cap (LNK1189), and the scaffolded
@@ -71,5 +71,5 @@ it stabilises.
 ## License
 
 Dual-licensed under MIT and Apache-2.0 to match jackdaw's own
-licensing. Scaffolded extensions are yours — pick any license you
+licensing. Scaffolded extensions are yours; pick any license you
 like.

@@ -13,7 +13,7 @@ publish = false
 # extension as a plain library and register it into their own
 # editor binary via
 # `EditorPlugin::new().with_extension("{{project-name}}", || Box::new({{crate_name | pascal_case}}))`.
-# `[[bin]]` gives you a local launcher — `cargo run` spawns a
+# `[[bin]]` gives you a local launcher: `cargo run` spawns a
 # jackdaw editor with only this extension registered, so you can
 # exercise it end-to-end without a separate editor project.
 [lib]
@@ -30,8 +30,8 @@ bevy = "0.18"
 # failure modes. Builds like any other Bevy project.
 #
 # `default-features = false` drops jackdaw's `dylib` feature, which
-# would otherwise pull in `jackdaw_sdk`'s proxy dylib — the Rust
-# `dylib` crate-type that hits Windows MSVC's 65,535 export cap.
+# would otherwise pull in `jackdaw_sdk`'s proxy dylib (the Rust
+# `dylib` crate-type that hits Windows MSVC's 65,535 export cap).
 # The static path doesn't need it.
 #
 # jackdaw 0.4 isn't on crates.io yet; pin to the main branch until
